@@ -1,3 +1,5 @@
+![ZYGOS — a WebAssembly runtime written from scratch in Zig](banner.png)
+
 # ZYGOS
 
 **ZYGOS** is a WebAssembly runtime written from scratch in Zig: a fast interpreter, a two-tier JIT (baseline and optimizing), a garbage collector, and Component Model support — with its own GDB RSP debugger and DWARF parser.
